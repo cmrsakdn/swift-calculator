@@ -15,7 +15,7 @@ Swift ve SwiftUI kullanılarak geliştirilmiş, temel matematiksel işlemleri ge
 ## 💻 Gereksinimler
 
 - macOS 14.0 veya üzeri
-<img width="200" height="800" alt="image" src="https://github.com/user-attachments/assets/a7c4f238-a5ef-471f-b817-d844bb4c4ab4" />
+<img width="260" alt="Hesap Makinesi Ekran Görüntüsü" src="https://github.com/user-attachments/assets/a7c4f238-a5ef-471f-b817-d844bb4c4ab4" />
 
 ```[cite: 1, 2]
 
